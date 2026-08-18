@@ -1,0 +1,27 @@
+{
+  "name": "dsh-new-session-fix",
+  "description": "修复「新建工作区后点 + 号不新建会话」：会话复用规则跳过当前空白会话，New Session 必然 mint 新会话",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "lib/index.mjs",
+  "files": [
+    "lib",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "default": "./lib/index.mjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
+  },
+  "engines": {
+    "node": ">=22.19.0",
+    "dsh": ">=0.1.0-rc.5"
+  },
+  "license": "MIT"
+}
